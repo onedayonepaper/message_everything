@@ -1,0 +1,13 @@
+{
+  "id": "todo_1761749941749_7l0l9zyex",
+  "title": "중복 기사 클러스터링 PoC",
+  "description": "임베딩 기반 클러스터",
+  "priority": "high",
+  "status": "pending",
+  "dueDate": "2025-11-15",
+  "tags": [
+    "Daily 6AM",
+    "IR"
+  ],
+  "createdAt": "2025-10-29T14:59:01.749Z"
+}

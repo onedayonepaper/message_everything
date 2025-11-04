@@ -1,0 +1,12 @@
+{
+  "id": "todo_1761749941739_9gv1pqcml",
+  "title": "공부 루틴 템플릿 고정(주제 로테이션)",
+  "description": "월:Go / 화:6AM / 수:정책 / 목:IoT / 금:키오스크",
+  "priority": "high",
+  "status": "pending",
+  "dueDate": "2025-10-31",
+  "tags": [
+    "Study"
+  ],
+  "createdAt": "2025-10-29T14:59:01.739Z"
+}

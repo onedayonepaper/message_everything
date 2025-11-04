@@ -1,0 +1,258 @@
+{
+  "timezone": "Asia/Seoul",
+  "date_range": {
+    "start": "2025-10-30",
+    "end": "2025-11-30"
+  },
+  "events": [],
+  "todos": [
+    {
+      "name": "무릎 보호대 선택/구매",
+      "status": "To Do",
+      "due": "2025-10-31",
+      "project": "Health",
+      "tags": "",
+      "notes": "슬개대 vs 무릎 감싸는 보호대 비교, 계단 내리막 고려"
+    },
+    {
+      "name": "러닝폼 셀프 촬영 & 체크리스트",
+      "status": "To Do",
+      "due": "2025-11-03",
+      "project": "Health",
+      "tags": "",
+      "notes": "외측 통증 포인트 관찰, 케이던스 유지"
+    },
+    {
+      "name": "무릎 통증 스케일 기록",
+      "status": "To Do",
+      "due": "2025-11-02",
+      "project": "Health",
+      "tags": "리커버리",
+      "notes": "계단/내리막 통증 0~10, 위치 메모"
+    },
+    {
+      "name": "무릎 통증 스케일 기록",
+      "status": "To Do",
+      "due": "2025-11-09",
+      "project": "Health",
+      "tags": "리커버리",
+      "notes": "계단/내리막 통증 0~10, 위치 메모"
+    },
+    {
+      "name": "무릎 통증 스케일 기록",
+      "status": "To Do",
+      "due": "2025-11-16",
+      "project": "Health",
+      "tags": "리커버리",
+      "notes": "계단/내리막 통증 0~10, 위치 메모"
+    },
+    {
+      "name": "무릎 통증 스케일 기록",
+      "status": "To Do",
+      "due": "2025-11-23",
+      "project": "Health",
+      "tags": "리커버리",
+      "notes": "계단/내리막 통증 0~10, 위치 메모"
+    },
+    {
+      "name": "무릎 통증 스케일 기록",
+      "status": "To Do",
+      "due": "2025-11-30",
+      "project": "Health",
+      "tags": "리커버리",
+      "notes": "계단/내리막 통증 0~10, 위치 메모"
+    },
+    {
+      "name": "공부 루틴 템플릿 고정(주제 로테이션)",
+      "status": "To Do",
+      "due": "2025-10-31",
+      "project": "Study",
+      "tags": "",
+      "notes": "월:Go / 화:6AM / 수:정책 / 목:IoT / 금:키오스크"
+    },
+    {
+      "name": "LLM 요약 PoC",
+      "status": "To Do",
+      "due": "2025-11-10",
+      "project": "Daily 6AM",
+      "tags": "LLM",
+      "notes": "길이/톤/출처 유지"
+    },
+    {
+      "name": "키워드 트렌드 추출 PoC",
+      "status": "To Do",
+      "due": "2025-11-12",
+      "project": "Daily 6AM",
+      "tags": "NLP",
+      "notes": "N-gram/TF-IDF/랭킹"
+    },
+    {
+      "name": "중복 기사 클러스터링 PoC",
+      "status": "To Do",
+      "due": "2025-11-15",
+      "project": "Daily 6AM",
+      "tags": "IR",
+      "notes": "임베딩 기반 클러스터"
+    },
+    {
+      "name": "Slack/카카오 채널 옵션 결정",
+      "status": "To Do",
+      "due": "2025-11-08",
+      "project": "Daily 6AM",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "대시보드 스케치",
+      "status": "To Do",
+      "due": "2025-11-22",
+      "project": "Daily 6AM",
+      "tags": "",
+      "notes": "최근 7/30일 히스토리 + 클릭로그"
+    },
+    {
+      "name": "v1.0 릴리스 점검",
+      "status": "To Do",
+      "due": "2025-11-30",
+      "project": "Daily 6AM",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "라우팅/인덱싱 마무리",
+      "status": "To Do",
+      "due": "2025-11-07",
+      "project": "Go Media Server",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "HLS 스트리밍 테스트",
+      "status": "To Do",
+      "due": "2025-11-14",
+      "project": "Go Media Server",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "Docker 배포 스크립트",
+      "status": "To Do",
+      "due": "2025-11-21",
+      "project": "Go Media Server",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "키오스크 모드 설정",
+      "status": "To Do",
+      "due": "2025-11-09",
+      "project": "Android Kiosk",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "프린터 드라이버 연동",
+      "status": "To Do",
+      "due": "2025-11-16",
+      "project": "Android Kiosk",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "결제 UX 초안",
+      "status": "To Do",
+      "due": "2025-11-23",
+      "project": "Android Kiosk",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "devices.yaml 초안",
+      "status": "To Do",
+      "due": "2025-11-05",
+      "project": "IoT",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "Zigbee 게이트웨이 테스트",
+      "status": "To Do",
+      "due": "2025-11-13",
+      "project": "IoT",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "원격 릴레이 박스 v0.1",
+      "status": "To Do",
+      "due": "2025-11-20",
+      "project": "IoT",
+      "tags": "",
+      "notes": ""
+    },
+    {
+      "name": "미국 정책/포트폴리오 주간 리뷰",
+      "status": "To Do",
+      "due": "2025-11-01",
+      "project": "Finance",
+      "tags": "투자",
+      "notes": "에너지/반도체/리쇼어링 이슈 체크"
+    },
+    {
+      "name": "미국 정책/포트폴리오 주간 리뷰",
+      "status": "To Do",
+      "due": "2025-11-08",
+      "project": "Finance",
+      "tags": "투자",
+      "notes": "에너지/반도체/리쇼어링 이슈 체크"
+    },
+    {
+      "name": "미국 정책/포트폴리오 주간 리뷰",
+      "status": "To Do",
+      "due": "2025-11-15",
+      "project": "Finance",
+      "tags": "투자",
+      "notes": "에너지/반도체/리쇼어링 이슈 체크"
+    },
+    {
+      "name": "미국 정책/포트폴리오 주간 리뷰",
+      "status": "To Do",
+      "due": "2025-11-22",
+      "project": "Finance",
+      "tags": "투자",
+      "notes": "에너지/반도체/리쇼어링 이슈 체크"
+    },
+    {
+      "name": "미국 정책/포트폴리오 주간 리뷰",
+      "status": "To Do",
+      "due": "2025-11-29",
+      "project": "Finance",
+      "tags": "투자",
+      "notes": "에너지/반도체/리쇼어링 이슈 체크"
+    },
+    {
+      "name": "오버나이트 오트 SOP 작성",
+      "status": "To Do",
+      "due": "2025-11-01",
+      "project": "LifeOps",
+      "tags": "",
+      "notes": "아침 고정 루틴화"
+    },
+    {
+      "name": "주간 밀프렙(일요일)",
+      "status": "To Do",
+      "due": "2025-11-02",
+      "project": "LifeOps",
+      "tags": "식단",
+      "notes": "단백질/식이섬유 중심, 저녁은 라이트"
+    },
+    {
+      "name": "식재료 기록지 리팩토링(간단)",
+      "status": "To Do",
+      "due": "2025-11-11",
+      "project": "LifeOps",
+      "tags": "",
+      "notes": ""
+    }
+  ]
+}

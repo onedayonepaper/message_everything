@@ -1,0 +1,13 @@
+{
+  "id": "todo_1761749941742_vdyi4c2d4",
+  "title": "LLM 요약 PoC",
+  "description": "길이/톤/출처 유지",
+  "priority": "high",
+  "status": "pending",
+  "dueDate": "2025-11-10",
+  "tags": [
+    "Daily 6AM",
+    "LLM"
+  ],
+  "createdAt": "2025-10-29T14:59:01.742Z"
+}

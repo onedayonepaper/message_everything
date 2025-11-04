@@ -1,0 +1,12 @@
+{
+  "id": "todo_1761749941773_8vb2o0p7e",
+  "title": "키오스크 모드 설정",
+  "description": "",
+  "priority": "high",
+  "status": "pending",
+  "dueDate": "2025-11-09",
+  "tags": [
+    "Android Kiosk"
+  ],
+  "createdAt": "2025-10-29T14:59:01.773Z"
+}

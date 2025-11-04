@@ -1,0 +1,13 @@
+{
+  "id": "todo_1761749941745_wq0qmy13f",
+  "title": "키워드 트렌드 추출 PoC",
+  "description": "N-gram/TF-IDF/랭킹",
+  "priority": "high",
+  "status": "pending",
+  "dueDate": "2025-11-12",
+  "tags": [
+    "Daily 6AM",
+    "NLP"
+  ],
+  "createdAt": "2025-10-29T14:59:01.745Z"
+}
